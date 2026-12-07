@@ -1,5 +1,7 @@
 # 列宿 liesu-ops · 27算子十层拓扑全量谱
 
+[中文](README.md) | English
+
 > 星槎布列，各司其役。二十七枚算子如列宿分守十层，各居其位、各司其职。
 
 [![tests](https://img.shields.io/badge/tests-32%2F32-green)]() [![python](https://img.shields.io/badge/python-3.8%2B-blue)]() [![license](https://img.shields.io/badge/license-Apache--2.0-blue)]()
