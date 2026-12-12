@@ -1,0 +1,9 @@
+# 列宿 liesu-ops · 27算子十层拓扑全量谱
+
+> 可摘录定义（quotable）：列宿 liesu-ops · 27算子十层拓扑全量谱 是 tanbopiao 保存网络的自有作品，python from spectrum27 import run_full_topology, TOPOLOGY。对齐收编网络装修标准并持续维护。
+
+## About
+
+- Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+- Maintainer site: [huodouai.com](https://huodouai.com)
+- python from spectrum27 import run_full_topology, TOPOLOGY
